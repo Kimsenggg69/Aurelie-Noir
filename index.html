@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#472530">
+<meta name="description" content="Aurelie Noir — Handcrafted signature drinks, specialty coffees, teas, and sparkling botanicals.">
+<meta property="og:title" content="Aurelie Noir · Signature Drinks">
+<meta property="og:description" content="Thoughtful flavors, composed for a moment of pleasure. Explore our signature drinks and customize your order.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233c2418'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff5ef' font-family='Georgia,serif' font-style='italic' font-size='34'%3EA%3C/text%3E%3C/svg%3E">
+<title>Aurelie Noir · Signature Drinks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&amp;family=Instrument+Serif:ital@1&amp;family=Inter:wght@400;500;600&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="order.css"><script src="order-data.js" defer></script><script src="order-pricing.js" defer></script><script src="order-store.js" defer></script><script src="order-api.js" defer></script><script src="order-ui.js" defer></script><script src="app.js" defer></script>
+<link rel="stylesheet" href="menu.css"><script defer src="menu.js"></script>
+</head>
+<body>
+<header id="header"><a class="brand" href="#top">Aurelie <i>Noir</i></a><nav id="primary-nav" class="primary-nav" aria-label="Primary navigation"><a href="#top">Home</a><a href="#stage">Drinks</a><a href="#full-menu">Menu</a><a href="#story">Story</a><span class="nav-line" aria-hidden="true"></span></nav><div class="header-actions"><button class="order-link" id="hero-order" type="button">Order</button><button id="cart-button" class="cart-button" type="button" aria-label="View order">Cart <span id="cart-count">0</span></button><button id="fullscreen" type="button" aria-label="Enter fullscreen" aria-pressed="false" hidden>⛶</button><button id="motion" aria-pressed="false">Pause motion</button></div></header>
+<main id="top">
+<div class="hero">
+<section id="stage" aria-label="Signature drink showcase" aria-roledescription="carousel">
+<div id="scenes" aria-hidden="true"></div>
+<article class="copy" aria-live="polite" aria-atomic="true"><div class="eyebrow"><span class="rule"></span> Signature collection</div><h1><span id="first">Fraise</span> <i id="last">Velours</i></h1><p id="note">Ripe strawberry folded through vanilla cream</p><strong id="price">$2.75</strong></article>
+<aside class="drink-profile" aria-label="Drink details">
+<h2>In the glass</h2><p id="profile-name"></p>
+<dl><dt>Ingredients</dt><dd id="profile-ingredients"></dd><dt>Serving</dt><dd id="profile-serving"></dd></dl>
+<a href="#full-menu">Discover the menu <span aria-hidden="true">↗</span></a>
+</aside>
+<div class="paging"><button id="prev" aria-label="Previous drink">‹</button><span id="counter">01 / 06</span><button id="next" aria-label="Next drink">›</button></div>
+<a class="scroll-cue" href="#full-menu">Explore the menu <span>↓</span></a>
+</section>
+<nav class="hero-nav" aria-label="Choose a signature drink"><div class="nav-title">The collection</div><div id="menu"></div></nav>
+</div>
+<section id="full-menu" class="menu-area" aria-labelledby="menu-heading">
+<div class="menu-intro"><div><p class="kicker">Aurelie Noir · La carte</p><h2 id="menu-heading" tabindex="-1">The Menu</h2></div><p>From an afternoon pick-me-up to a moment worth lingering over.</p></div>
+<div class="menu-tools"><label for="menu-search">Find a drink</label><input id="menu-search" type="search" placeholder="Search drinks (e.g., latte, matcha...)"><div id="menu-filters" aria-label="Filter menu"></div></div><nav class="category-nav" aria-label="Menu categories"><div class="category-inner" id="category-tabs"></div></nav>
+<div id="categories" class="categories"></div>
+<noscript><p class="no-js">Please enable JavaScript to explore our full drink menu.</p></noscript>
+</section>
+<section id="story" class="story"><p>Notre philosophie</p><h2>Every pour,<br><em>considered.</em></h2><p>Thoughtful flavors, composed for a moment of pleasure.</p></section>
+<section class="ingredient-section"><p class="kicker">Les ingrédients</p><h2>Made of little wonders.</h2><div class="ingredient-row">
+<article><span>01</span><img src="assets/2-fruit.png" alt="" loading="lazy"><h3>Matcha leaves</h3><p>Earthy, delicate, and beautifully green.</p></article>
+<article><span>02</span><img src="assets/menu/ingredients/espresso.webp" alt="" loading="lazy"><h3>Roasted coffee beans</h3><p>Rich aroma with a deep finish.</p></article>
+<article><span>03</span><img src="assets/0-fruit.png" alt="" loading="lazy"><h3>Strawberries</h3><p>Juicy fruit with a bright sweetness.</p></article>
+<article><span>04</span><img src="assets/3-fruit.png" alt="" loading="lazy"><h3>Mangoes</h3><p>Golden fruit with a velvety texture.</p></article>
+<article><span>05</span><img src="assets/1-fruit.png" alt="" loading="lazy"><h3>Blueberries</h3><p>Dark berries with a lively tang.</p></article>
+<article><span>06</span><img src="assets/5-fruit.png" alt="" loading="lazy"><h3>Dark chocolate</h3><p>Deep cocoa notes for a lingering finish.</p></article>
+</div></section><div class="flavor-band" aria-hidden="true"><div>Fraise ✦ Matcha ✦ Cassis ✦ Mangue ✦ Pêche ✦ Cacao ✦ Fraise ✦ Matcha ✦ Cassis ✦ Mangue ✦ Pêche ✦ Cacao ✦</div></div>
+</main>
+<footer><div><span class="brand">Aurelie <i>Noir</i></span><p>Drinks for the moments in between.</p></div><div><p>Opening hours<br>To be announced</p><p>Location<br>To be announced</p></div><small>© Aurelie Noir · <a class="device-preview-link" href="preview.html">Device preview</a></small></footer>
+<div id="order-overlay" hidden><div class="order-backdrop"></div><section id="order-panel" role="dialog" aria-modal="true" aria-labelledby="order-title" tabindex="-1"></section></div><div id="order-toast" role="status" aria-live="polite"></div></body></html>

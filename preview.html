@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Device preview · Aurelie Noir</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#ddd8cd;color:#33271e;font:15px system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:center;gap:16px;padding:8px 12px;background:#faf7f1;border-bottom:1px solid #cabfaf}
+select,a{padding:10px;min-height:44px;color:inherit;font:inherit}select{background:white;border:1px solid #ab9d8d;border-radius:10px}
+main{flex:1;min-height:0;display:flex;justify-content:center}iframe{height:100%;width:100%;max-width:100%;border:none;background:white;box-shadow:0 0 24px #342d2022}
+@media(max-width:440px){header{gap:5px;font-size:13px}}
+</style></head><body>
+<header><label for="device">Preview size</label><select id="device"><option value="390">Phone · 390 px</option><option value="768">Tablet · 768 px</option><option value="100%">Fit window</option></select><a href="index.html">Exit preview</a></header>
+<main><iframe title="Aurelie Noir live preview" src="index.html" allowfullscreen></iframe></main>
+<script>
+const device = document.querySelector('#device');
+const preview = document.querySelector('iframe');
+function resizePreview() {
+  preview.style.width = device.value === '100%' ? '100%' : device.value + 'px';
+}
+device.addEventListener('change', resizePreview);
+resizePreview();
+</script></body></html>
